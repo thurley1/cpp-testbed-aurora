@@ -1,0 +1,11 @@
+{
+  "name": "aurora-engine",
+  "version": "2.4.0",
+  "dependencies": [
+    "fmt",
+    "spdlog",
+    "nlohmann-json",
+    { "name": "gtest", "version>=": "1.14.0" },
+    "catch2"
+  ]
+}
