@@ -1,0 +1,35 @@
+#ifndef AURORA_RISK_EXPOSURE_HPP
+#define AURORA_RISK_EXPOSURE_HPP
+
+#include <cstdint>
+#include <map>
+#include <memory>
+#include <optional>
+#include <set>
+#include <string>
+#include <string_view>
+#include <vector>
+
+namespace aurora::risk {
+
+/// Pre-trade risk: limits, positions, exposure, margin, kill switch.
+class Exposure {
+public:
+    explicit Exposure(std::string label) : label_(std::move(label)) {}
+
+    double gross() const {
+        return limits_;
+    }
+
+    double net() const {
+        return limits_;
+    }
+
+private:
+    std::string label_;
+    std::vector<std::string> limits_;
+};
+
+}  // namespace aurora::risk
+
+#endif  // AURORA_RISK_EXPOSURE_HPP
