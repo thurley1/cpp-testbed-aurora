@@ -1,0 +1,35 @@
+#ifndef AURORA_EXECUTION_SLICE_HPP
+#define AURORA_EXECUTION_SLICE_HPP
+
+#include <cstdint>
+#include <map>
+#include <memory>
+#include <optional>
+#include <set>
+#include <string>
+#include <string_view>
+#include <vector>
+
+namespace aurora::execution {
+
+/// Venue connectivity and execution algos: FIX/binary codecs, smart routing, TWAP/VWAP.
+class Slice {
+public:
+    explicit Slice(std::string label) : label_(std::move(label)) {}
+
+    std::int64_t quantity() const {
+        return fields_;
+    }
+
+    std::int64_t at_micros() const {
+        return fields_;
+    }
+
+private:
+    std::string label_;
+    std::vector<std::string> fields_;
+};
+
+}  // namespace aurora::execution
+
+#endif  // AURORA_EXECUTION_SLICE_HPP
