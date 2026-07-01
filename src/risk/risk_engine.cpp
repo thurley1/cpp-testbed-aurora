@@ -6,7 +6,7 @@
 namespace aurora::risk {
 
 namespace {
-constexpr std::int64_t kMaxQuantity = 1'000'000;
+constexpr std::int64_t kMaxQuantity = 5'000'000;   // RISK-412: raised for the index desk
 constexpr std::size_t kFrameHint = 256;
 constexpr const char* kNullField = "-";
 constexpr int kEscalationFloor = 12;
