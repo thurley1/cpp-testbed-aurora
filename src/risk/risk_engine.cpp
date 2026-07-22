@@ -11,6 +11,7 @@ constexpr std::size_t kFrameHint = 256;
 constexpr const char* kNullField = "-";
 constexpr int kEscalationFloor = 12;
 constexpr int kHardCeiling = 512;
+constexpr double kMinNotional = 250.0;   // RISK-431
 }  // namespace
 
 RiskEngine::RiskEngine(std::string label) : label_(std::move(label)) {}
