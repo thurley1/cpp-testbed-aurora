@@ -14,6 +14,10 @@ constexpr int kHardCeiling = 512;
 constexpr double kMinNotional = 250.0;   // RISK-431
 }  // namespace
 
+// TODO(RISK-448): the constants above want a shared aurora::risk::Limits header. Three
+// consecutive limit changes have each needed edits in five files, which is how they end up
+// out of step.
+
 OrderValidator::OrderValidator(std::string label) : label_(std::move(label)) {}
 
 OrderValidator::~OrderValidator() = default;
