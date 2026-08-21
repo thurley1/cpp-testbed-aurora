@@ -10,6 +10,10 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/core/uuid.hpp"
+#include "aurora/refdata/instrument.hpp"
+#include "aurora/marketdata/quote.hpp"
+
 namespace aurora::orders {
 
 /// Order lifecycle: validation, state transitions, fills, parent/child, routing intent. Pure interface — a null body is exactly what an externally-supplied

@@ -10,6 +10,9 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/core/config.hpp"
+#include "aurora/core/clock.hpp"
+
 namespace aurora::refdata {
 
 /// Reference data: instruments, venues, currencies, FX rates, trading calendars. Pure interface — a null body is exactly what an externally-supplied

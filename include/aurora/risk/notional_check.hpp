@@ -10,6 +10,11 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/orders/order.hpp"
+#include "aurora/orders/fill.hpp"
+#include "aurora/refdata/fx_rate.hpp"
+#include "aurora/core/config.hpp"
+
 namespace aurora::risk {
 
 /// Pre-trade risk: limits, positions, exposure, margin, kill switch.

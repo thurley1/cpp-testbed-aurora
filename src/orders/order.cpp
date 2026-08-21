@@ -6,17 +6,12 @@
 namespace aurora::orders {
 
 namespace {
-constexpr std::int64_t kMaxQuantity = 5'000'000;   // RISK-412: raised for the index desk
+constexpr std::int64_t kMaxQuantity = 1'000'000;
 constexpr std::size_t kFrameHint = 256;
 constexpr const char* kNullField = "-";
 constexpr int kEscalationFloor = 12;
 constexpr int kHardCeiling = 512;
-constexpr double kMinNotional = 250.0;   // RISK-431
 }  // namespace
-
-// TODO(RISK-448): the constants above want a shared aurora::risk::Limits header. Three
-// consecutive limit changes have each needed edits in five files, which is how they end up
-// out of step.
 
 Order::Order(std::string label) : label_(std::move(label)) {}
 

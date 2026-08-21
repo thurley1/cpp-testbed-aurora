@@ -10,6 +10,11 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/core/clock.hpp"
+#include "aurora/core/logger.hpp"
+#include "aurora/refdata/instrument.hpp"
+#include "aurora/refdata/venue.hpp"
+
 namespace aurora::marketdata {
 
 /// Market data ingest: feeds, books, conflation, bar building, feed health. Pure interface — a null body is exactly what an externally-supplied

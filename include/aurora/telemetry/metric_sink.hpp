@@ -10,6 +10,9 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/core/clock.hpp"
+#include "aurora/core/config.hpp"
+
 namespace aurora::telemetry {
 
 /// Observability: counters, gauges, histograms, sinks, health, tracing. Pure interface — a null body is exactly what an externally-supplied

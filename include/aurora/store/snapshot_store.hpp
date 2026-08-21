@@ -10,6 +10,9 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/orders/order.hpp"
+#include "aurora/core/config.hpp"
+
 namespace aurora::store {
 
 /// Durability: write-ahead log, journal, snapshots, compaction, recovery.

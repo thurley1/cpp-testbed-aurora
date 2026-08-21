@@ -10,6 +10,12 @@
 #include <string_view>
 #include <vector>
 
+#include "aurora/orders/order.hpp"
+#include "aurora/orders/cancel.hpp"
+#include "aurora/risk/risk_decision.hpp"
+#include "aurora/refdata/venue.hpp"
+#include "aurora/core/logger.hpp"
+
 namespace aurora::execution {
 
 /// Venue connectivity and execution algos: FIX/binary codecs, smart routing, TWAP/VWAP. Pure interface — a null body is exactly what an externally-supplied
